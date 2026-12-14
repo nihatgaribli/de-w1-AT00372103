@@ -1,6 +1,6 @@
 # de-w1 — Həftə 1: mühit, formatlar və böyük fayllar
 
-Python ilə Data Mühəndisliyi · AzTU · M656a
+Python ilə Data Mühəndisliyi · AzTU · M656a4
 
 ## Mühit
 

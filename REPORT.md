@@ -1,6 +1,6 @@
 # Həftə 1 — Mühit, formatlar və böyük fayllar (ID 372103)
 
-**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** AT00372103 (generatora verilən ədəd: 372103)
+**Ad, soyad:** Nihat Garibli · **Qrup:** M656a4 · **Tələbə ID:** AT00372103 (generatora verilən ədəd: 372103)
 
 Data: `python gen_w1.py 372103` → `sales_372103.csv`. Bütün rəqəmlər `python run_all.py 372103` ilə yenidən alınır; data repoya yüklənmir.
 

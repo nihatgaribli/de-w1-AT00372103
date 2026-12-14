@@ -1,6 +1,6 @@
 # Qərar jurnalı (ID 372103)
 
-**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** AT00372103 (generatora verilən ədəd: 372103)
+**Ad, soyad:** Nihat Garibli · **Qrup:** M656a4 · **Tələbə ID:** AT00372103 (generatora verilən ədəd: 372103)
 
 ## 1. Vergüllü məbləğlər: düzəltmək, atmaq yox
 - **Qərar:** `12,34` → `12.34`; 3 200 sətir saxlanıldı.
