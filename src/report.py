@@ -42,6 +42,8 @@ def build_report(d: dict) -> str:
     t3 = tw["table"].set_index("method")
     return f"""# Həftə 1 — Mühit, formatlar və böyük fayllar (ID {sid})
 
+**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** {sid}
+
 Data: `python gen_w1.py {sid}` → `sales_{sid}.csv`. Bütün rəqəmlər `python run_all.py {sid}` ilə yenidən alınır; data repoya yüklənmir.
 
 ## Data
@@ -99,6 +101,8 @@ def build_decisions(d: dict) -> str:
     total = sum(s["totals"].values())
     ft = fm["table"].set_index("format")
     return f"""# Qərar jurnalı (ID {sid})
+
+**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** {sid}
 
 ## 1. Vergüllü məbləğlər: düzəltmək, atmaq yox
 - **Qərar:** `12,34` → `12.34`; {n(st['comma'])} sətir saxlanıldı.

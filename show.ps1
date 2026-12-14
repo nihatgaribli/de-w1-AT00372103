@@ -11,6 +11,7 @@ $env:PYTHONIOENCODING = "utf-8"
 $py = ".\.venv\Scripts\python.exe"
 Write-Host "whoami : $(whoami)"
 Write-Host "date   : $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
+Write-Host "Ad     : Nihat Garibli (M656a)"
 Write-Host "ID     : $Id"
 Write-Host ("-" * 60)
 switch ($Step) {
