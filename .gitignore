@@ -1,0 +1,15 @@
+# Data files are generated from the student ID and are not uploaded.
+data/
+*.csv
+!results/*.csv
+*.jsonl
+*.parquet
+
+# Virtual environment
+.venv/
+
+# Personal study notes for the oral defense
+DEFENSE_NOTES.md
+
+__pycache__/
+*.pyc
