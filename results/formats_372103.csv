@@ -1,0 +1,5 @@
+format,size_mb,write_s,read_full_s,read_amount_s
+CSV,45.23,1.037,0.154,0.15
+JSON Lines,96.39,1.29,2.699,2.679
+Parquet (snappy),8.38,0.219,0.042,0.009
+Parquet (zstd),5.19,0.229,0.036,0.009

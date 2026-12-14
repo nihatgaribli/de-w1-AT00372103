@@ -1,0 +1,4 @@
+method,time_s,tracemalloc_peak_mb,rss_growth_mb
+Python generator,4.113,0.19,0.1
+pandas chunksize,1.603,7.89,13.3
+DuckDB,0.127,0.01,76.8
